@@ -1,0 +1,16 @@
+Sort Name   File                        Swaps       Comparisons          Loops           NanoSeconds
+Bubble      1 (random)                257,539           498,501        499,499         11,177,200 ns
+Bubble      2 (ascending)                   0           498,501        499,499          1,045,400 ns
+Bubble      3 (descending)            498,433           498,501        499,499          1,267,100 ns
+Insertion   1 (random)                257,539           257,539        258,537          7,822,300 ns
+Insertion   2 (ascending)                   0                 0            998             14,400 ns
+Insertion   3 (descending)            498,433           498,433        499,431          1,309,400 ns
+MergeSort   1 (random)                      0            12,695          9,965          2,509,200 ns
+MergeSort   2 (ascending)                   0             8,917          9,965            315,200 ns
+MergeSort   3 (descending)                  0             9,069          9,965            168,800 ns
+QuickSort   1 (random)                  6,210            12,800         12,137            770,700 ns
+QuickSort   2 (ascending)             499,499           500,498        499,499          5,796,900 ns
+QuickSort   3 (descending)            233,150           466,793        465,859          4,125,300 ns
+Selection   1 (random)                    999           498,501        499,500          5,648,700 ns
+Selection   2 (ascending)                 999           498,501        499,500          4,650,000 ns
+Selection   3 (descending)                999           498,501        499,500            903,700 ns
